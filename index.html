@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- PAGE 1 -->
+        <section id="birthdayPage" class="page active">
+
+            <div class="card">
+
+                <div class="emoji">🎂</div>
+
+                <h1>Happy Birthday, My Love! ❤️</h1>
+
+                <p>
+                    Happy birthday lovelovee ko.
+                    I made this little surprise just for you :).
+                </p>
+
+                <button onclick="nextPage()">
+                    Open Your Surprise 💌
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 2 -->
+        <section id="messagePage" class="page">
+
+            <div class="card">
+
+                <h1>For You 💗</h1>
+
+                <p>
+                    I don't know if I can perfectly put everything
+                    I feel into words, but I want you to know that I'm really happy that I have you in my life, babyyy.
+                </p>
+
+                <p>
+                    I’m really glad we get to celebrate your birthday together. I hope you felt as happy and special today as you deserve to.
+                </p>
+
+                <p>
+                    And... there's actually one more thing
+                    I want to ask you.
+                </p>
+
+                <button onclick="nextPage()">
+                    One More Thing... 👀
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3 -->
+        <section id="questionPage" class="page">
+
+            <div class="card">
+
+                <div class="emoji">💐</div>
+
+                <h1>So...</h1>
+
+                <h2>
+                    Will you go on a date with me? ❤️
+                </h2>
+
+                <div class="buttons">
+
+                    <button onclick="yesClicked()">
+                        YES ❤️
+                    </button>
+
+                    <button id="noButton" onclick="moveNoButton()">
+                        NO 😭
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 4 -->
+        <section id="yesPage" class="page">
+
+            <div class="card">
+
+                <div class="emoji">🩷💐💛</div>
+
+                <h1>YAYYYYY!!!</h1>
+
+                <p>
+                    You said YES! 💛.
+                </p>
+
+                <p>
+                    Then it's officially a date. 💛😏
+                </p>
+
+                <p>
+                    Happy birthday again, loveelove ko. 
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
